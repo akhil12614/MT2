@@ -1,0 +1,145 @@
+
+body {
+    font-family: Arial;
+    background-color: white;
+    margin: 0;
+    padding: 20px;
+    color: #333333;
+}
+
+.page{
+    width: 850px;
+    margin: 0 auto;
+    background-color:white;
+    border: 3px solid #163b6d;
+    border-radius: 12px;
+    padding: 15px;
+}
+
+.header {
+    background-color: #0c2a52;
+    color: white;
+    padding: 18px 25px;
+    border-radius: 8px 8px 0 0;
+}
+
+.header h1 {
+    margin: 0;
+    font-size: 20px;
+}
+
+.banner {
+    margin: 8px 0 4px 20px;
+    font-size: 13px;
+    color: #4a5568;
+}
+
+.navbar {
+    background-color: #0c2a52;
+    padding: 10px 25px;
+    margin-bottom: 20px;
+}
+
+.navbar a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    margin-right: 25px;
+}
+
+
+
+.card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border: 1px solid #d1d5db;
+    border-radius: 10px;
+    padding: 25px;
+    background-color: #ffffff;
+}
+
+.image {
+    width: 30%;
+    text-align: center;
+}
+
+.image img {
+    width: 320px;
+    height: 220px;
+    object-fit: contain;
+    border-radius: 6px;
+}
+
+.product-info {
+    width: 50%;
+}
+
+.product-info h2 {
+    margin: 0 0 8px 0;
+    font-size: 24px;
+    color: #1e293b;
+}
+
+.description {
+    margin: 0 0 18px 0;
+    font-size: 15px;
+    color: #475569;
+}
+
+.product-info h3 {
+    margin: 0 0 8px 0;
+    font-size: 16px;
+    color: #1e293b;
+}
+
+.Specifications{
+    margin: 0 0 22px 0;
+    padding-left: 20px;
+    font-size: 14px;
+    color: #334155;
+    line-height: 1.8;
+}
+
+.action-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 10px;
+}
+
+.price-box {
+    display: flex;
+    flex-direction: column;
+}
+
+
+
+.price {
+    font-size: 24px;
+    font-weight: bold;
+    color: #d9483b;
+}
+
+.button {
+    display: flex;
+    gap: 10px;
+}
+
+.bee {
+    padding: 10px 18px;
+    font-size: 14px;
+    font-weight: bold;
+    color: #ffffff;
+    border: none;
+    border-radius: 7px;
+}
+
+.buy-now {
+    background-color: #1e73be;
+}
+.add-cart {
+    background-color: #e68a1e;
+}
+
